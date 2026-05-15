@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Sonic Characters</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- Floating Rings -->
+        <div class="rings">
+            <img src="images/ring.png" class="ring ring1">
+            <img src="images/ring.png" class="ring ring2">
+            <img src="images/ring.png" class="ring ring3">
+        </div>
+
+        <header>
+            <h1>Sonic Characters</h1>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="characters.html">Characters</a>
+            </nav>
+        </header>
+
+        <section>
+
+            <h2>Main Characters</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="images/sonic.jpg">
+                    <h3>Sonic</h3>
+                </div>
+
+                <div class="card">
+                    <img src="images/shadow.jpg">
+                    <h3>Shadow</h3>
+                </div>
+
+                <div class="card">
+                    <img src="images/tails.jpg">
+                    <h3>Tails</h3>
+                </div>
+
+                <div class="card">
+                    <img src="images/knuckles.jpg">
+                    <h3>Knuckles</h3>
+                </div>
+
+            </div>
+
+            <h2>Leave a Review</h2>
+
+            <form id="review-form">
+
+                <input type="text"
+                       id="username"
+                       placeholder="Your name"
+                       required>
+
+                <select id="character">
+                    <option>Sonic</option>
+                    <option>Shadow</option>
+                    <option>Tails</option>
+                    <option>Knuckles</option>
+                    <option>Amy</option>
+                    <option>Silver</option>
+                </select>
+
+                <input type="number"
+                       id="rating"
+                       min="1"
+                       max="5"
+                       placeholder="Rating (1-5)"
+                       required>
+
+                <textarea id="comment"
+                          placeholder="Your thoughts..."></textarea>
+
+                <button type="submit">Submit Review</button>
+
+            </form>
+
+            <input type="text"
+                   id="search"
+                   placeholder="Search reviews...">
+
+            <div id="reviews-container"></div>
+
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+        <script src="script.js"></script>
+
+    </body>
+</html>

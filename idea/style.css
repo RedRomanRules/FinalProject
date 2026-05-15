@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #001f4d, #000814);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    background-color: #0044ff;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px cyan;
+}
+
+nav a {
+    color: yellow;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-shadow: 0 0 10px yellow;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px;
+}
+
+/* CARDS */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #002b80;
+    border: 2px solid cyan;
+    width: 180px;
+    text-align: center;
+    border-radius: 15px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px cyan;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px;
+}
+
+input,
+textarea,
+select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background-color: yellow;
+    color: black;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    box-shadow: 0 0 15px yellow;
+}
+
+/* REVIEWS */
+.review {
+    background-color: #001f4d;
+    border: 1px solid cyan;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.review:hover {
+    box-shadow: 0 0 15px cyan;
+}
+
+/* FLOATING RINGS */
+.rings {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.ring {
+    position: absolute;
+    width: 80px;
+    opacity: 0.7;
+}
+
+.ring1 {
+    top: 20%;
+    left: -100px;
+    animation: drift 15s linear infinite;
+}
+
+.ring2 {
+    top: 50%;
+    left: -150px;
+    animation: drift 20s linear infinite;
+}
+
+.ring3 {
+    top: 75%;
+    left: -120px;
+    animation: drift 18s linear infinite;
+}
+
+@keyframes drift {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(120vw);
+    }
+}
